@@ -1,6 +1,6 @@
 # Eugenio Alberca
 
-### Software Engineering Undergraduate | Systems Security & Data Science
+### Software Engineering Undergraduate | Data Science & AI Systems
 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/eudev/)
 [![Mail Badge](https://img.shields.io/badge/-Email-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:albercahumanes@gmail.com)
