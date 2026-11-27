@@ -14,7 +14,7 @@ I am a Software Engineering student with a strong academic background in **Discr
 
 Unlike the traditional developer path, my approach is rooted in **Systems Security** and **Real-world Simulation**. I run a dedicated **Home Lab** (Self-hosted Environment) to validate reliable code, automate data pipelines, and analyze network behavior outside of theoretical sandboxes.
 
-🔭 **Current Focus:** Building an [Automated SSH Defense System](https://github.com/euu92/ssh-defense-system) to visualize and mitigate brute-force attacks in real-time.
+🔭 **Current Focus:** Building my own AI Harness.
 
 ---
 
